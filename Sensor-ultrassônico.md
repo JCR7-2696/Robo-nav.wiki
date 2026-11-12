@@ -3,7 +3,7 @@
 
 O sensor ultrassónico HC-SR04 mede distâncias utilizando ondas sonoras inaudíveis, de forma muito semelhante à ecolocalização dos morcegos. Ele calcula o tempo exato que um som leva para ir até um obstáculo e voltar para o sensor.
 
-Os 4 Pinos de Ligação
+## Os 4 Pinos de Ligação
 
 Para funcionar, o sensor precisa ser ligado a um microcontrolador (como o Arduino) através de quatro pinos principais:
 • VCC. Recebe a alimentação elétrica de 5V para ligar o circuito.
