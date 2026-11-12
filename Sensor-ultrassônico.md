@@ -10,4 +10,7 @@ Para funcionar, o sensor precisa ser ligado a um microcontrolador (como o Arduin
 • Trig (Trigger). É o gatilho que recebe um sinal elétrico para disparar o som.
 • Echo. É o pino de resposta que envia um sinal de volta quando o eco é detetado.
 • GND (Ground). Faz a ligação à terra para fechar o circuito elétrico.
+
+
+
 <img width="640" height="283" alt="sensorhcr" src="https://github.com/user-attachments/assets/1984d3fc-4e29-4016-9cc3-60ad73c7f8ee" />
