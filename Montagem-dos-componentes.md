@@ -1,4 +1,4 @@
-Fixação das placas no chassi e conexão dos cabos 
+Fixação das placas no chassi e conexão dos cabos. As placas foram parafusadas com excessão da protoboard que foi fixada com fita dupla face. 
 
 
 
